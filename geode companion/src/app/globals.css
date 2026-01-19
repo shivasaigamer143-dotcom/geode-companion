@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 50% 18%; /* #192841 */
+    --foreground: 0 0% 75%; /* #C0C0C0 */
+    --card: 220 50% 22%; /* #243B5A */
+    --card-foreground: 0 0% 85%; /* #D9D9D9 */
+    --popover: 220 50% 14%; /* #142033 */
+    --popover-foreground: 0 0% 85%; /* #D9D9D9 */
+    --primary: 127 100% 54%; /* #39FF14 */
+    --primary-foreground: 220 50% 10%; /* #0C1421 */
+    --secondary: 220 50% 28%; /* #304C73 */
+    --secondary-foreground: 127 100% 54%; /* #39FF14 */
+    --muted: 220 50% 28%; /* #304C73 */
+    --muted-foreground: 0 0% 55%; /* #8C8C8C */
+    --accent: 220 50% 35%; /* #3E5E8C */
+    --accent-foreground: 0 0% 95%; /* #F2F2F2 */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 50% 28%; /* #304C73 */
+    --input: 220 50% 28%; /* #304C73 */
+    --ring: 127 100% 54%; /* #39FF14 */
+    --radius: 0.5rem;
+
+    --chart-1: 127 100% 54%;
+    --chart-2: 220 50% 50%;
+    --chart-3: 0 0% 75%;
+    --chart-4: 127 80% 40%;
+    --chart-5: 220 40% 40%;
+
+    /* Sidebar specific variables */
+    --sidebar-background: 220 50% 14%; /* #142033 */
+    --sidebar-foreground: 0 0% 75%; /* #C0C0C0 */
+    --sidebar-primary: 127 100% 54%;
+    --sidebar-primary-foreground: 220 50% 10%;
+    --sidebar-accent: 220 50% 22%; /* #243B5A */
+    --sidebar-accent-foreground: 127 100% 54%;
+    --sidebar-border: 220 50% 22%;
+    --sidebar-ring: 127 100% 54%;
+  }
+
+  .dark {
+    --background: 220 50% 18%;
+    --foreground: 0 0% 75%;
+    --card: 220 50% 22%;
+    --card-foreground: 0 0% 85%;
+    --popover: 220 50% 14%;
+    --popover-foreground: 0 0% 85%;
+    --primary: 127 100% 54%;
+    --primary-foreground: 220 50% 10%;
+    --secondary: 220 50% 28%;
+    --secondary-foreground: 127 100% 54%;
+    --muted: 220 50% 28%;
+    --muted-foreground: 0 0% 55%;
+    --accent: 220 50% 35%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 50% 28%;
+    --input: 220 50% 28%;
+    --ring: 127 100% 54%;
+
+    --chart-1: 127 100% 54%;
+    --chart-2: 220 50% 50%;
+    --chart-3: 0 0% 75%;
+    --chart-4: 127 80% 40%;
+    --chart-5: 220 40% 40%;
+    
+    /* Sidebar specific variables */
+    --sidebar-background: 220 50% 14%;
+    --sidebar-foreground: 0 0% 75%;
+    --sidebar-primary: 127 100% 54%;
+    --sidebar-primary-foreground: 220 50% 10%;
+    --sidebar-accent: 220 50% 22%;
+    --sidebar-accent-foreground: 127 100% 54%;
+    --sidebar-border: 220 50% 22%;
+    --sidebar-ring: 127 100% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

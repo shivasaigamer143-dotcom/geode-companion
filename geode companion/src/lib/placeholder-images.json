@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "newsImage1",
+      "description": "A futuristic hydroponics farm with glowing green plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1714560560652-e923cb9e30c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoeWRyb3BvbmljcyUyMGZhcm18ZW58MHx8fHwxNzY3NDI3MTQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hydroponics farm"
+    },
+    {
+      "id": "newsImage2",
+      "description": "Industrial pipes and valves of a water filtration system.",
+      "imageUrl": "https://images.unsplash.com/photo-1591719227979-6b31ccf57124?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxpbmR1c3RyaWFsJTIwcGlwZXN8ZW58MHx8fHwxNzY3NDI1NTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "industrial pipes"
+    },
+    {
+      "id": "newsImage3",
+      "description": "Abstract swirls of colorful light and stars, representing art.",
+      "imageUrl": "https://images.unsplash.com/photo-1533158388470-9a56699990c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhYnN0cmFjdCUyMGFydHxlbnwwfHx8fDE3NjczMzcyMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "avatar",
+      "description": "A portrait of a person in a futuristic setting.",
+      "imageUrl": "https://images.unsplash.com/photo-1711397130454-8a7f0d520256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3J0cmFpdCUyMGZ1dHVyaXN0aWN8ZW58MHx8fHwxNzY3NDI3MTQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait futuristic"
+    }
+  ]
+}
